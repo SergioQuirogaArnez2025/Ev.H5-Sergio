@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bmw-prestige-demo.netlify.app/sitemap.xml

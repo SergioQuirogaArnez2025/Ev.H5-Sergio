@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="BMW Prestige Motors">
+  <rect width="96" height="96" rx="20" fill="#373485"/>
+  <circle cx="48" cy="48" r="31" fill="#fff"/>
+  <path d="M48 17a31 31 0 0 1 31 31H48Z" fill="#33A0D1"/>
+  <path d="M48 79A31 31 0 0 1 17 48h31Z" fill="#33A0D1"/>
+  <circle cx="48" cy="48" r="31" fill="none" stroke="#111827" stroke-width="5"/>
+  <text x="48" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#C52B30">BMW</text>
+</svg>

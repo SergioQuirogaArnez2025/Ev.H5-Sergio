@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BMW Prestige Motors | Experiencia premium electrificada</title>
+    <meta name="description" content="Landing page moderna de BMW Prestige Motors con modelos destacados, carrito interactivo, PWA, accesibilidad y modo claro/oscuro.">
+    <meta name="theme-color" content="#373485">
+    <meta property="og:title" content="BMW Prestige Motors">
+    <meta property="og:description" content="Descubre modelos BMW seleccionados, agenda una prueba y arma tu selección premium.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/hero-1.webp">
+    <link rel="canonical" href="https://bmw-prestige-demo.netlify.app/">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/images/hero-1.webp" as="image" fetchpriority="high">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#modelos">Saltar al contenido</a>
+    <header class="site-header" aria-label="Navegacion principal">
+      <nav class="nav">
+        <a class="brand" href="#inicio" aria-label="Inicio BMW Prestige Motors">
+          <img class="brand-logo" src="assets/icons/bmw-logo.png" width="52" height="52" alt="Logo BMW">
+          <span>Prestige Motors</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#modelos">Modelos</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#contacto">Contacto</a>
+          <button class="theme-toggle" type="button" aria-label="Cambiar tema">
+            <span aria-hidden="true">◐</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-label="Promociones BMW">
+        <div class="hero-slider">
+          <article class="hero-slide is-active" data-slide>
+            <img src="assets/images/hero-1.webp" width="1600" height="900" alt="BMW Serie 3 en color azul frente a fondo urbano" fetchpriority="high">
+            <div class="hero-content reveal is-visible">
+              <p class="eyebrow">Performance premium</p>
+              <h1>BMW Prestige Motors</h1>
+              <p>Selecciona modelos BMW con tecnologia eficiente, diseno ejecutivo y una experiencia digital creada para decidir mejor.</p>
+              <a class="btn primary" href="#modelos">Ver modelos</a>
+            </div>
+          </article>
+          <article class="hero-slide" data-slide>
+            <img src="assets/images/hero-2.webp" width="1600" height="900" alt="BMW Serie 4 en carretera" loading="lazy">
+            <div class="hero-content">
+              <p class="eyebrow">Movilidad electrificada</p>
+              <h2>Elegancia que tambien piensa en el futuro</h2>
+              <p>Explora una linea enfocada en potencia, seguridad y eficiencia para ciudad o carretera.</p>
+              <a class="btn primary" href="#contacto">Agendar prueba</a>
+            </div>
+          </article>
+          <article class="hero-slide" data-slide>
+            <img src="assets/images/hero-3.webp" width="1600" height="900" alt="Modelos BMW estacionados en presentacion" loading="lazy">
+            <div class="hero-content">
+              <p class="eyebrow">Interior inteligente</p>
+              <h2>Control, confort y conectividad</h2>
+              <p>Un sitio pensado como vitrina digital: rapido, responsivo y facil de usar desde cualquier pantalla.</p>
+              <a class="btn primary" href="#experiencia">Conocer mas</a>
+            </div>
+          </article>
+        </div>
+        <div class="slider-controls" aria-label="Controles del carrusel">
+          <button type="button" data-prev aria-label="Promocion anterior">‹</button>
+          <button type="button" data-next aria-label="Promocion siguiente">›</button>
+        </div>
+        <div class="slider-dots" role="tablist" aria-label="Seleccionar promocion"></div>
+      </section>
+
+      <section class="intro section reveal" id="experiencia">
+        <div>
+          <p class="eyebrow">Propuesta de valor</p>
+          <h2>Una experiencia premium, clara y directa</h2>
+        </div>
+        <p>BMW Prestige Motors es una vitrina digital academica para explorar vehiculos de alta gama, comparar opciones y crear una seleccion de compra simulada. El objetivo es combinar diseno moderno, accesibilidad y rendimiento web.</p>
+      </section>
+
+      <section class="features section" aria-label="Beneficios principales">
+        <article class="feature reveal">
+          <span aria-hidden="true">⚡</span>
+          <h3>Respuesta inmediata</h3>
+          <p>Interacciones rapidas, imagenes optimizadas y codigo sin dependencias pesadas.</p>
+        </article>
+        <article class="feature reveal">
+          <span aria-hidden="true">◎</span>
+          <h3>Diseno responsivo</h3>
+          <p>La interfaz se adapta a movil, tablet y escritorio con navegacion sencilla.</p>
+        </article>
+        <article class="feature reveal">
+          <span aria-hidden="true">✓</span>
+          <h3>Compra simulada</h3>
+          <p>El carrito permite sumar modelos, modificar cantidades y ver el total.</p>
+        </article>
+      </section>
+
+      <section class="models section" id="modelos">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Modelos destacados</p>
+          <h2>Arma tu seleccion BMW</h2>
+        </div>
+        <div class="shop-layout">
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <aside class="cart reveal" aria-label="Carrito de compras">
+            <div class="cart-head">
+              <h2>Carrito</h2>
+              <button class="link-button" type="button" id="clear-cart">Vaciar</button>
+            </div>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-total">
+              <span>Total estimado</span>
+              <strong id="cart-total">$0</strong>
+            </div>
+            <a class="btn secondary full" href="#contacto">Solicitar cotizacion</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="contact section" id="contacto">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Agenda tu prueba</p>
+          <h2>Recibe una respuesta personalizada</h2>
+          <p>Completa el formulario y validaremos tus datos antes de enviar la solicitud. Esta vista funciona sin servidor para mantener el despliegue simple en Netlify.</p>
+          <div class="socials" aria-label="Redes sociales">
+            <a href="https://www.facebook.com/BMW" target="_blank" rel="noopener" aria-label="Facebook de BMW">f</a>
+            <a href="https://www.instagram.com/bmw/" target="_blank" rel="noopener" aria-label="Instagram de BMW">◎</a>
+            <a href="https://www.linkedin.com/company/bmw-group/" target="_blank" rel="noopener" aria-label="LinkedIn de BMW">in</a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <label>
+            Nombre completo
+            <input type="text" name="name" autocomplete="name" minlength="3" required>
+            <small></small>
+          </label>
+          <label>
+            Correo electronico
+            <input type="email" name="email" autocomplete="email" required>
+            <small></small>
+          </label>
+          <label>
+            Modelo de interes
+            <select name="model" required>
+              <option value="">Selecciona un modelo</option>
+              <option>BMW i4 eDrive40</option>
+              <option>BMW Serie 3 M Sport</option>
+              <option>BMW X5 xDrive40i</option>
+            </select>
+            <small></small>
+          </label>
+          <label>
+            Mensaje
+            <textarea name="message" rows="4" minlength="10" required></textarea>
+            <small></small>
+          </label>
+          <button class="btn primary full" type="submit">Enviar solicitud</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Proyecto academico no oficial inspirado en BMW. Las marcas pertenecen a sus respectivos titulares.</p>
+      <a href="#inicio">Volver arriba</a>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
